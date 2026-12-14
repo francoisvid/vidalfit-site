@@ -16,7 +16,7 @@ export function PrivacyPolicy() {
     {
       icon: Eye,
       title: "Utilisation des données",
-      content: "Vos données sont utilisées exclusivement pour améliorer votre expérience utilisateur et ne sont pas partagées avec des tiers."
+      content: "Vos données sont utilisées exclusivement pour améliorer votre expérience utilisateur. Elles ne sont ni vendues ni partagées à des fins commerciales ; seuls des prestataires techniques y accèdent pour assurer le service (voir « Messagerie avec votre coach et notifications »)."
     },
     {
       icon: Bell,
@@ -77,7 +77,23 @@ export function PrivacyPolicy() {
                 <li>Objectifs de fitness</li>
                 <li>Mesures corporelles (taille, poids, age, genre)</li>
                 <li>Historique d'activité</li>
+                <li>Messages échangés avec votre coach</li>
+                <li>Identifiant de notification de votre appareil (jeton), pour vous envoyer les notifications</li>
               </ul>
+            </section>
+
+            <section className="mb-8">
+              <h2 className="text-2xl font-semibold text-brand-primary mb-4">Messagerie avec votre coach et notifications</h2>
+              <p className="text-gray-300 mb-4">
+                Si vous êtes suivi par un coach, vous pouvez échanger des messages avec lui dans l'application. Ces messages sont conservés
+                sur nos serveurs et ne sont lisibles que par vous et par votre coach.
+              </p>
+              <p className="text-gray-300 mb-4">
+                Pour vous prévenir d'un nouveau message, nous envoyons une notification sur votre téléphone. Le nom de votre coach et le début
+                du message figurent dans cette notification : pour la délivrer, ils transitent par le service de notifications Expo
+                (Expo / 650 Industries, Inc.), puis par Apple ou Google selon votre téléphone. Vous pouvez désactiver les notifications
+                à tout moment dans les réglages de votre téléphone ; les messages restent alors consultables dans l'application.
+              </p>
             </section>
 
             <section className="mb-8">
