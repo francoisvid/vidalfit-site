@@ -93,8 +93,8 @@ export function TermsOfService() {
                             <div className="text-gray-300 mb-4">
                                 <h3 className="font-semibold mb-2">Prix et durées disponibles :</h3>
                                 <ul className="list-disc pl-6 space-y-2">
-                                    <li>Abonnement mensuel à 1,99€/mois</li>
-                                    <li>Abonnement annuel à 19,99€/an (16% d'économie par rapport au plan mensuel)</li>
+                                    <li>Abonnement mensuel à 2,99€/mois</li>
+                                    <li>Abonnement annuel à 34,99€/an (soit environ 2,92€/mois)</li>
                                 </ul>
 
                                 <h3 className="font-semibold mt-4 mb-2">Période d'essai gratuite :</h3>
