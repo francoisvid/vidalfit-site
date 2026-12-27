@@ -16,7 +16,7 @@ export function PrivacyPolicy() {
     {
       icon: Eye,
       title: "Utilisation des données",
-      content: "Vos données sont utilisées exclusivement pour améliorer votre expérience utilisateur. Elles ne sont ni vendues ni partagées à des fins commerciales ; seuls des prestataires techniques y accèdent pour assurer le service (voir « Messagerie avec votre coach et notifications »)."
+      content: "Vos données servent à faire fonctionner l'application et à l'améliorer. Elles ne sont ni vendues ni partagées à des fins commerciales ; seuls des prestataires techniques y accèdent pour assurer le service (voir « Prestataires »)."
     },
     {
       icon: Bell,
@@ -65,6 +65,9 @@ export function PrivacyPolicy() {
             <section className="mb-8">
               <h2 className="text-2xl font-semibold text-brand-primary mb-4">Informations détaillées</h2>
               <p className="text-gray-300 mb-4">
+                Dernière mise à jour : 27 décembre 2026.
+              </p>
+              <p className="text-gray-300 mb-4">
                 Cette politique de confidentialité décrit comment VidalFit collecte, utilise et protège vos informations personnelles lorsque vous utilisez notre application.
               </p>
             </section>
@@ -78,8 +81,66 @@ export function PrivacyPolicy() {
                 <li>Mesures corporelles (taille, poids, age, genre)</li>
                 <li>Historique d'activité</li>
                 <li>Messages échangés avec votre coach</li>
+                <li>Données de santé que vous choisissez de partager avec l'application (voir « Données de santé »)</li>
+                <li>Discussions avec le coach IA, gênes et blessures que vous y notez, si vous l'activez</li>
                 <li>Identifiant de notification de votre appareil (jeton), pour vous envoyer les notifications</li>
               </ul>
+            </section>
+
+            <section className="mb-8">
+              <h2 className="text-2xl font-semibold text-brand-primary mb-4">Données de santé</h2>
+              <p className="text-gray-300 mb-4">
+                Sur iPhone, vous pouvez autoriser VidalFit à lire des données d'Apple Santé. Vous choisissez lesquelles, et vous pouvez changer d'avis à tout moment dans les réglages de votre iPhone. Selon vos choix, l'application lit :
+              </p>
+              <ul className="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+                <li>votre sommeil et ses phases ;</li>
+                <li>votre variabilité cardiaque, votre pouls au repos et votre fréquence cardiaque ;</li>
+                <li>vos entraînements, y compris ceux d'autres applications, et l'effort associé ;</li>
+                <li>vos pas, distances, étages et calories dépensées ;</li>
+                <li>votre poids, votre taille, votre masse grasse, votre saturation en oxygène et votre fréquence respiratoire.</li>
+              </ul>
+              <p className="text-gray-300 mb-4">
+                Ces données servent à vous montrer votre activité, vos nuits, votre récupération et votre forme. Les calculs de forme et de récupération se font sur votre téléphone : vos relevés de variabilité cardiaque, de pouls et de phases de sommeil ne sont pas envoyés sur nos serveurs. Si vous l'autorisez, l'application enregistre aussi vos séances, leur effort, votre poids et votre taille dans Apple Santé.
+              </p>
+              <p className="text-gray-300 mb-4">
+                Si vous êtes suivi par un coach, vous pouvez lui transmettre vos bilans et vos relevés du jour (durée de sommeil, pas, alimentation, douleurs, blessures). Ils ne sont enregistrés sur nos serveurs et visibles par votre coach qu'avec votre accord, que vous pouvez retirer à tout moment.
+              </p>
+              <p className="text-gray-300 mb-4">
+                Vos données de santé ne sont jamais utilisées à des fins publicitaires, ni vendues.
+              </p>
+            </section>
+
+            <section className="mb-8">
+              <h2 className="text-2xl font-semibold text-brand-primary mb-4">Coach IA</h2>
+              <p className="text-gray-300 mb-4">
+                Le coach IA est facultatif. Il répond grâce à Claude, une intelligence artificielle de la société Anthropic (États-Unis). Rien ne lui est envoyé tant que vous n'avez pas donné votre accord dans l'application. Ensuite, chaque fois que vous lui écrivez, nous transmettons à Anthropic ce qui est utile à la réponse :
+              </p>
+              <ul className="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+                <li>vos messages dans la discussion en cours ;</li>
+                <li>votre profil : prénom (ou nom d'utilisateur), âge, sexe, taille, poids, objectif de poids, niveau et objectif ;</li>
+                <li>vos programmes, vos séances et votre historique d'entraînement ;</li>
+                <li>un résumé de votre forme : condition, fatigue, forme, durée de votre dernière nuit, et si votre sommeil, votre pouls au repos et votre variabilité cardiaque sont sous, dans ou au-dessus de votre habitude ;</li>
+                <li>les gênes et blessures que vous avez notées.</li>
+              </ul>
+              <p className="text-gray-300 mb-4">
+                Votre nom de famille, votre adresse e-mail et vos relevés détaillés d'Apple Santé ne sont pas transmis, sauf si vous les écrivez vous-même dans un message. Le résumé de votre forme sert à la réponse en cours et n'est pas enregistré sur nos serveurs.
+              </p>
+              <p className="text-gray-300 mb-4">
+                Vos discussions et votre liste de gênes sont conservées sur nos serveurs jusqu'à ce que vous les supprimiez. Votre coach n'y a pas accès. Si vous retirez votre accord dans l'onglet Coach, elles sont effacées de nos serveurs et plus rien n'est envoyé à Anthropic.
+              </p>
+              <p className="text-gray-300 mb-4">
+                De son côté, Anthropic supprime en principe ces échanges sous 30 jours. Ils peuvent être conservés plus longtemps si la loi l'exige ou s'ils sont signalés comme contraires à ses règles d'utilisation (jusqu'à deux ans). Par défaut, ils ne servent pas à entraîner ses modèles.
+              </p>
+              <p className="text-gray-300 mb-4">
+                Le coach IA peut se tromper. Il ne pose pas de diagnostic et ne remplace pas l'avis d'un professionnel de santé. Il propose, et rien n'est modifié dans vos séances sans votre validation.
+              </p>
+            </section>
+
+            <section className="mb-8">
+              <h2 className="text-2xl font-semibold text-brand-primary mb-4">Import de programmes</h2>
+              <p className="text-gray-300 mb-4">
+                Lorsqu'un coach importe un programme à partir d'un document, le contenu de ce document est transmis à Anthropic pour être lu et converti en séances, dans les mêmes conditions de conservation. Évitez d'y laisser des informations personnelles inutiles.
+              </p>
             </section>
 
             <section className="mb-8">
@@ -97,9 +158,32 @@ export function PrivacyPolicy() {
             </section>
 
             <section className="mb-8">
+              <h2 className="text-2xl font-semibold text-brand-primary mb-4">Prestataires</h2>
+              <p className="text-gray-300 mb-4">
+                Nous faisons appel aux prestataires suivants, chacun pour ce qui le concerne :
+              </p>
+              <ul className="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+                <li>Anthropic : réponses du coach IA et lecture des programmes importés ;</li>
+                <li>Expo, Apple et Google : envoi des notifications ;</li>
+                <li>RevenueCat, Apple et Google : gestion des abonnements de l'application ;</li>
+                <li>Stripe : paiements en ligne des coachs et de leurs clients ;</li>
+                <li>PostHog : mesure d'utilisation de l'application et détection des erreurs.</li>
+              </ul>
+              <p className="text-gray-300 mb-4">
+                Certains, dont Anthropic et PostHog, traitent ces données aux États-Unis.
+              </p>
+            </section>
+
+            <section className="mb-8">
               <h2 className="text-2xl font-semibold text-brand-primary mb-4">Vos droits</h2>
               <p className="text-gray-300 mb-4">
                 Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, de suppression et de portabilité de vos données personnelles.
+                Lorsque nous nous appuyons sur votre accord, par exemple pour le coach IA ou le partage de données de santé avec votre coach,
+                vous pouvez le retirer à tout moment.
+              </p>
+              <p className="text-gray-300 mb-4">
+                La suppression de votre compte efface aussi vos discussions avec le coach IA et votre liste de gênes. Vous pouvez également
+                adresser une réclamation à la CNIL (cnil.fr).
               </p>
             </section>
           </div>
