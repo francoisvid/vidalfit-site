@@ -130,7 +130,7 @@ export function TermsOfService() {
                             <h2 className="text-2xl font-semibold text-brand-primary mb-4">10. Contact</h2>
                             <p className="text-gray-300 mb-4">
                                 Pour toute question concernant ces conditions ou l'application, contactez-nous à :
-                                support@vidalfit.com
+                                contact@vidalfit.fr
                             </p>
                         </section>
 
