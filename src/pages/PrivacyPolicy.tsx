@@ -65,10 +65,17 @@ export function PrivacyPolicy() {
             <section className="mb-8">
               <h2 className="text-2xl font-semibold text-brand-primary mb-4">Informations détaillées</h2>
               <p className="text-gray-300 mb-4">
-                Dernière mise à jour : 27 décembre 2026.
+                Dernière mise à jour : 30 décembre 2026.
               </p>
               <p className="text-gray-300 mb-4">
                 Cette politique de confidentialité décrit comment VidalFit collecte, utilise et protège vos informations personnelles lorsque vous utilisez notre application.
+              </p>
+            </section>
+
+            <section className="mb-8">
+              <h2 className="text-2xl font-semibold text-brand-primary mb-4">Responsable des données</h2>
+              <p className="text-gray-300 mb-4">
+                François Vidal est responsable du traitement de vos données. Pour toute question ou pour exercer vos droits, écrivez à contact@vidalfit.fr.
               </p>
             </section>
 
@@ -82,6 +89,7 @@ export function PrivacyPolicy() {
                 <li>Historique d'activité</li>
                 <li>Messages échangés avec votre coach</li>
                 <li>Données de santé que vous choisissez de partager avec l'application (voir « Données de santé »)</li>
+                <li>Douleurs ou antécédents que vous indiquez pour adapter votre programme (voir « Douleurs et antécédents »)</li>
                 <li>Discussions avec le coach IA, gênes et blessures que vous y notez, si vous l'activez</li>
                 <li>Identifiant de notification de votre appareil (jeton), pour vous envoyer les notifications</li>
               </ul>
@@ -107,6 +115,28 @@ export function PrivacyPolicy() {
               </p>
               <p className="text-gray-300 mb-4">
                 Vos données de santé ne sont jamais utilisées à des fins publicitaires, ni vendues.
+              </p>
+            </section>
+
+            <section className="mb-8">
+              <h2 className="text-2xl font-semibold text-brand-primary mb-4">Douleurs et antécédents</h2>
+              <p className="text-gray-300 mb-4">
+                À l'inscription, puis dans votre profil (« Mon programme »), vous pouvez indiquer des zones sensibles : cou, épaules, coudes, poignets, dos, hanches, genoux, chevilles, ou un problème cardiaque. Cette question est facultative. Vous pouvez répondre « Aucune », et vous aurez quand même un programme.
+              </p>
+              <p className="text-gray-300 mb-4">
+                Ce sont des données de santé. Nous ne les enregistrons qu'avec votre accord explicite, demandé sur le même écran. Nous conservons les zones choisies et la date de votre accord, sans autre détail médical.
+              </p>
+              <p className="text-gray-300 mb-4">
+                Elles servent uniquement à créer votre programme : nous écartons des exercices qui sollicitent ces zones et nous adaptons l'effort. Ce choix est fait automatiquement par nos serveurs, selon des règles fixes, sans intelligence artificielle. Vous pouvez à tout moment modifier votre programme ou en créer un autre.
+              </p>
+              <p className="text-gray-300 mb-4">
+                Votre coach ne voit pas ces réponses. Elles ne sont transmises ni au coach IA, ni à un autre service que l'hébergeur de nos serveurs, et ne servent jamais à la publicité.
+              </p>
+              <p className="text-gray-300 mb-4">
+                Vous pouvez les modifier ou les effacer dans votre profil, « Mon programme » : les effacer retire votre accord. Le programme déjà créé reste en place jusqu'à ce que vous en créiez un nouveau. Sans action de votre part, nous les gardons tant que votre compte existe, et elles sont supprimées avec lui.
+              </p>
+              <p className="text-gray-300 mb-4">
+                Ce programme ne remplace pas l'avis d'un professionnel de santé. En cas de douleur, d'antécédent ou de doute, parlez-en à votre médecin avant de commencer.
               </p>
             </section>
 
@@ -163,6 +193,8 @@ export function PrivacyPolicy() {
                 Nous faisons appel aux prestataires suivants, chacun pour ce qui le concerne :
               </p>
               <ul className="list-disc pl-6 text-gray-300 space-y-2 mb-4">
+                <li>Hostinger : hébergement de nos serveurs ;</li>
+                <li>Mailjet : envoi des e-mails et liste de contacts ;</li>
                 <li>Anthropic : réponses du coach IA et lecture des programmes importés ;</li>
                 <li>Expo, Apple et Google : envoi des notifications ;</li>
                 <li>RevenueCat, Apple et Google : gestion des abonnements de l'application ;</li>
@@ -178,11 +210,11 @@ export function PrivacyPolicy() {
               <h2 className="text-2xl font-semibold text-brand-primary mb-4">Vos droits</h2>
               <p className="text-gray-300 mb-4">
                 Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, de suppression et de portabilité de vos données personnelles.
-                Lorsque nous nous appuyons sur votre accord, par exemple pour le coach IA ou le partage de données de santé avec votre coach,
+                Lorsque nous nous appuyons sur votre accord, par exemple pour le coach IA, vos douleurs et antécédents ou le partage de données de santé avec votre coach,
                 vous pouvez le retirer à tout moment.
               </p>
               <p className="text-gray-300 mb-4">
-                La suppression de votre compte efface aussi vos discussions avec le coach IA et votre liste de gênes. Vous pouvez également
+                La suppression de votre compte efface aussi vos discussions avec le coach IA et votre liste de gênes, ainsi que vos douleurs et antécédents. Pour exercer vos droits, écrivez à contact@vidalfit.fr. Vous pouvez également
                 adresser une réclamation à la CNIL (cnil.fr).
               </p>
             </section>
